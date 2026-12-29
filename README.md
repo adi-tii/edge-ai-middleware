@@ -1,7 +1,4 @@
-# Hardware-Agnostic Edge AI Middleware — Project Showcase
-
-**Magna International · MISAL · Engineering case study**  
-Aditi Choudhary · Qualcomm integration, ROS 2 validation and profiling · December 2026
+# Hardware-Agnostic Edge AI Middleware
 
 ## 1. Project overview
 
